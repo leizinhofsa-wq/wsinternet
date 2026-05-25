@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos de Internet - WS SUPORT TELECOM E INFORMÁTICA</title>
+  <style>
+    body {
+      overflow-x: hidden;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0d47a1, #1976d2, #42a5f5);
+      position: relative;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      color: #000000;
+      font-weight: bold;
+      margin-bottom: 10px;
+      -webkit-text-stroke: 2px white;
+      text-shadow: 2px 2px 4px rgba(255,255,255,0.7);
+    }
+
+    p {
+      color: #000000;
+      margin-bottom: 30px;
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .speed {
+      font-size: 32px;
+      font-weight: bold;
+      color: #1565c0;
+    }
+
+    .price {
+      font-size: 28px;
+      color: #2e7d32;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      color: #444;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #1565c0;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #0d47a1;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #777;
+      font-size: 14px;
+    }
+      .emoji {
+      position: fixed;
+      font-size: 30px;
+      animation: subir 12s linear infinite;
+      opacity: 0.25;
+      z-index: 0;
+    }
+
+    .emoji:nth-child(1) { left: 5%; animation-delay: 0s; }
+    .emoji:nth-child(2) { left: 20%; animation-delay: 3s; }
+    .emoji:nth-child(3) { left: 40%; animation-delay: 6s; }
+    .emoji:nth-child(4) { left: 60%; animation-delay: 1s; }
+    .emoji:nth-child(5) { left: 80%; animation-delay: 4s; }
+
+    @keyframes subir {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+      }
+      100% {
+        transform: translateY(-120vh) rotate(360deg);
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="emoji">🚀</div>
+  <div class="emoji">📡</div>
+  <div class="emoji">⚡</div>
+  <div class="emoji">🌐</div>
+  <div class="emoji">💻</div>
+
+  <div class="container">
+    <h1>WS SUPORT TELECOM E INFORMÁTICA</h1>
+    <p>Conecte-se com a melhor internet da região!<br>📍 Feira de Santana – BA</p>
+
+    <div style="background:#ffffff; padding:20px; border-radius:15px; margin-bottom:30px; box-shadow:0 4px 10px rgba(0,0,0,0.1); color:#333; line-height:1.8;">
+      ✅ 100% Fibra Óptica<br>
+      ✅ Wi‑Fi incluso<br>
+      ✅ Instalação rápida<br>
+      ✅ Suporte técnico local<br><br>
+
+      <strong>🌐 Internet rápida, estável e sem travamentos!</strong>
+    </div>
+
+    <div class="plans">
+
+      <div class="card">
+        <div class="speed">💻 100 MEGAS</div>
+        <div class="price">R$ 60,00/mês</div>
+        <ul>
+          <li>100% Fibra Óptica</li>
+          <li>Wi‑Fi Incluso</li>
+          <li>Suporte Técnico Local</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5575991403825" target="_blank">Contratar</a>
+      </div>
+
+      <div class="card">
+        <div class="speed">⚡ 300 MEGAS</div>
+        <div class="price">R$ 70,00/mês</div>
+        <ul>
+          <li>IPTV Incluso</li>
+          <li>Filmes, Séries e Futebol</li>
+          <li>Wi‑Fi Incluso</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5575991403825" target="_blank">Contratar</a>
+      </div>
+
+      <div class="card">
+        <div class="speed">🚀 400 MEGAS</div>
+        <div class="price">R$ 80,00/mês</div>
+        <ul>
+          <li>IPTV Incluso</li>
+          <li>Filmes, Séries e Futebol</li>
+          <li>Ultra Velocidade</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5575991403825" target="_blank">Contratar</a>
+      </div>
+
+      <div class="card">
+        <div class="speed">🏎️ 550 MEGAS</div>
+        <div class="price">R$ 100,00/mês</div>
+        <ul>
+          <li>IPTV Incluso</li>
+          <li>Filmes, Séries e Futebol</li>
+          <li>Máxima Performance</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5575991403825" target="_blank">Contratar</a>
+      </div>
+
+    </div>
+
+    <footer>
+      © 2026 WS SUPORT TELECOM E INFORMÁTICA
+    </footer>
+  </div>
+
+</body>
+</html>
